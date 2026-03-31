@@ -866,6 +866,7 @@ multiplevariabledeclarations
 Multiset
 multithreading
 mutableexception
+mutationtest
 MVC
 mvn
 mvnrepository
@@ -1539,6 +1540,7 @@ xsl
 xslt
 xsltproc
 XSO
+Xss
 xwiki
 XXE
 XXXX
