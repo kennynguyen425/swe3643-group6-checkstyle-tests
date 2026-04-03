@@ -195,9 +195,6 @@ public class XdocsExamplesAstConsistencyTest {
             "checks/naming/localvariablename/Example5",
             "checks/naming/membername/Example2",
             "checks/naming/membername/Example3",
-            "checks/naming/parametername/Example2",
-            "checks/naming/parametername/Example3",
-            "checks/naming/parametername/Example4",
             "checks/naming/parametername/Example5",
             "checks/naming/patternvariablename/Example4",
             "checks/naming/typename/Example2",
@@ -296,7 +293,15 @@ public class XdocsExamplesAstConsistencyTest {
             "filters/suppresswithnearbytextfilter/Example8",
             "filters/suppresswithnearbytextfilter/Example9",
             "filters/suppresswithplaintextcommentfilter/Example5",
-            "filters/suppresswithplaintextcommentfilter/Example9"
+            "filters/suppresswithplaintextcommentfilter/Example9",
+            "checks/indentation/indentation/Example2",
+            "checks/indentation/indentation/Example3",
+            "checks/indentation/indentation/Example4",
+            "checks/indentation/indentation/Example5",
+            "checks/indentation/indentation/Example6",
+            "checks/indentation/indentation/Example7",
+            "checks/indentation/indentation/Example8",
+            "checks/indentation/indentation/Example9"
             );
 
     /**

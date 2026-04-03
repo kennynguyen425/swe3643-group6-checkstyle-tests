@@ -62,8 +62,7 @@ jobs:
 
   sonarqube:
     docker:
-      - image: &cs_img amitkumardeoghoria/jdk-21-groovy-git-mvn-ant-jq:v1
-
+      - image: &cs_img checkstyle/jdk-21-groovy-git-mvn-ant-jq:20260329
     steps:
       - checkout
       - run:
@@ -129,6 +128,7 @@ workflows:
       - validate-with-maven-script:
           name: no-exception-struts
           image-name: *cs_img
+          resource_class: medium+
           command: ./.ci/validation.sh no-exception-struts
       - validate-with-maven-script:
           name: no-exception-checkstyle-sevntu
