@@ -21,13 +21,9 @@ package com.puppycrawl.tools.checkstyle.checks.sizes;
 
 import static com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck.MSG_KEY;
 
-import java.nio.charset.CodingErrorAction;
-
 import org.junit.jupiter.api.Test;
 
 import com.puppycrawl.tools.checkstyle.AbstractModuleTestSupport;
-import com.puppycrawl.tools.checkstyle.DefaultConfiguration;
-import de.thetaphi.forbiddenapis.SuppressForbidden;
 
 public class LineLengthTabsCheckTest extends AbstractModuleTestSupport {
 
@@ -83,54 +79,4 @@ public class LineLengthTabsCheckTest extends AbstractModuleTestSupport {
         verifyWithInlineConfigParser(
                 getPath("InputLineLengthSimple1Five.java"), expected);
     }
-
-//    @Test
-//    public void testTabLineWithinMaxLength()
-//            throws Exception {
-//        final String[] expected = {
-//                "22: " + getCheckMessage(MSG_KEY, 80, 131),
-//        };
-//        verifyWithInlineConfigParser(
-//                getPath("InputLineLengthSimpleOne.java"), expected);
-//    }
-//
-//    @Test
-//    public void testTabLineWithinMaxLength_customWidth()
-//            throws Exception {
-//        final String[] expected = {
-//                "22: " + getCheckMessage(MSG_KEY, 80, 131),
-//        };
-//        verifyWithInlineConfigParser(
-//                getPath("InputLineLengthSimpleOne.java"), expected);
-//    }
-//
-//    @Test
-//    public void testMultipleTabsExceedMaxLength()
-//            throws Exception {
-//        final String[] expected = {
-//                "22: " + getCheckMessage(MSG_KEY, 80, 131),
-//        };
-//        verifyWithInlineConfigParser(
-//                getPath("InputLineLengthSimpleOne.java"), expected);
-//    }
-//
-//    @Test
-//    public void testMixedTabsAndSpaces()
-//            throws Exception {
-//        final String[] expected = {
-//                "22: " + getCheckMessage(MSG_KEY, 80, 131),
-//        };
-//        verifyWithInlineConfigParser(
-//                getPath("InputLineLengthSimpleOne.java"), expected);
-//    }
-//
-//    @Test
-//    public void testAtLineLengthLimit()
-//            throws Exception {
-//        final String[] expected = {
-//                "22: " + getCheckMessage(MSG_KEY, 80, 131),
-//        };
-//        verifyWithInlineConfigParser(
-//                getPath("InputLineLengthSimpleOne.java"), expected);
-//    }
 }
