@@ -21,13 +21,9 @@ package com.puppycrawl.tools.checkstyle.checks.sizes;
 
 import static com.puppycrawl.tools.checkstyle.checks.sizes.LineLengthCheck.MSG_KEY;
 
-import java.nio.charset.CodingErrorAction;
-
 import org.junit.jupiter.api.Test;
 
 import com.puppycrawl.tools.checkstyle.AbstractModuleTestSupport;
-import com.puppycrawl.tools.checkstyle.DefaultConfiguration;
-import de.thetaphi.forbiddenapis.SuppressForbidden;
 
 public class LineLengthTabsCheckTest extends AbstractModuleTestSupport {
 
