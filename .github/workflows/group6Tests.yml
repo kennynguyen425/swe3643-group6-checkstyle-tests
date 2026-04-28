@@ -26,4 +26,4 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run Group 6 LineLengthTabsCheckTest
-        run: mvn test -Dtest=LineLengthTabsCheckTest -Denforcer.skip=true -Dplexus-metadata.skip=true
+        run: mvn test -Dtest=LineLengthTabsCheckTest -Denforcer.skip=true -Dmaven.compiler.release=21 -Dplexus-metadata.skip=true
