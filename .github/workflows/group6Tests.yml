@@ -23,7 +23,7 @@ jobs:
           key: checkstyle-maven-cache-${{ hashFiles('**/pom.xml') }}
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Run Group 6 LineLengthTabsCheckTest
         run: mvn test -Dtest=LineLengthTabsCheckTest -Denforcer.skip=true -Dmaven.compiler.release=21 -Dplexus-metadata.skip=true
